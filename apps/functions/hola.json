@@ -1,0 +1,2056 @@
+[
+  [
+    {
+      "projectId": "stk-candidate-platform",
+      "series": {
+        "points": [
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796058547",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796062147",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1795986547",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1795990147",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          }
+        ],
+        "metric": {
+          "labels": {
+            "version": "__unknown__",
+            "module": "__unknown__",
+            "type": "LOOKUP"
+          },
+          "type": "firestore.googleapis.com/document/read_count"
+        },
+        "resource": {
+          "labels": {
+            "project_id": "stk-candidate-platform"
+          },
+          "type": "firestore_instance"
+        },
+        "metricKind": "DELTA",
+        "valueType": "INT64",
+        "metadata": null,
+        "unit": "",
+        "description": ""
+      }
+    },
+    {
+      "projectId": "stk-candidate-platform",
+      "series": {
+        "points": [
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796058547",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796062147",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "106",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796018947",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796022547",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796015347",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796018947",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "2",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1795986547",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1795990147",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "2",
+              "value": "int64Value"
+            }
+          }
+        ],
+        "metric": {
+          "labels": {
+            "type": "QUERY",
+            "module": "__unknown__",
+            "version": "__unknown__"
+          },
+          "type": "firestore.googleapis.com/document/read_count"
+        },
+        "resource": {
+          "labels": {
+            "project_id": "stk-candidate-platform"
+          },
+          "type": "firestore_instance"
+        },
+        "metricKind": "DELTA",
+        "valueType": "INT64",
+        "metadata": null,
+        "unit": "",
+        "description": ""
+      }
+    }
+  ],
+  [
+    {
+      "projectId": "fridacodeguard",
+      "series": {
+        "points": [
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796069347",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796072947",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "16",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796065747",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796069347",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "284",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796062147",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796065747",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "144",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796058547",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796062147",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "140",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796054947",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796058547",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "138",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796051347",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796054947",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "24",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796047747",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796051347",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "7",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796044147",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796047747",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796040547",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796044147",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796036947",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796040547",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796033347",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796036947",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "2",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796029747",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796033347",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796026147",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796029747",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796022547",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796026147",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "9",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796018947",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796022547",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796015347",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796018947",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "19",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796011747",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796015347",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796008147",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796011747",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796004547",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796008147",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796000947",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796004547",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1795997347",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796000947",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1795993747",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1795997347",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1795990147",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1795993747",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1795986547",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1795990147",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          }
+        ],
+        "metric": {
+          "labels": {
+            "module": "__unknown__",
+            "type": "LOOKUP",
+            "version": "__unknown__"
+          },
+          "type": "firestore.googleapis.com/document/read_count"
+        },
+        "resource": {
+          "labels": {
+            "project_id": "fridacodeguard"
+          },
+          "type": "firestore_instance"
+        },
+        "metricKind": "DELTA",
+        "valueType": "INT64",
+        "metadata": null,
+        "unit": "",
+        "description": ""
+      }
+    },
+    {
+      "projectId": "fridacodeguard",
+      "series": {
+        "points": [
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796069347",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796072947",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796065747",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796069347",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796062147",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796065747",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796058547",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796062147",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796054947",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796058547",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796051347",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796054947",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796047747",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796051347",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796044147",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796047747",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796040547",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796044147",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796036947",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796040547",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796033347",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796036947",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796029747",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796033347",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796026147",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796029747",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796022547",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796026147",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796018947",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796022547",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796015347",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796018947",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796011747",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796015347",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796008147",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796011747",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796004547",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796008147",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796000947",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796004547",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1795997347",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796000947",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1795993747",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1795997347",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1795990147",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1795993747",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1795986547",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1795990147",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          }
+        ],
+        "metric": {
+          "labels": {
+            "type": "NOT_FOUND",
+            "module": "__unknown__",
+            "version": "__unknown__"
+          },
+          "type": "firestore.googleapis.com/document/read_count"
+        },
+        "resource": {
+          "labels": {
+            "project_id": "fridacodeguard"
+          },
+          "type": "firestore_instance"
+        },
+        "metricKind": "DELTA",
+        "valueType": "INT64",
+        "metadata": null,
+        "unit": "",
+        "description": ""
+      }
+    },
+    {
+      "projectId": "fridacodeguard",
+      "series": {
+        "points": [
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796069347",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796072947",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796065747",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796069347",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "15",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796054947",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796058547",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "18",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796036947",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796040547",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796033347",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796036947",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "13",
+              "value": "int64Value"
+            }
+          }
+        ],
+        "metric": {
+          "labels": {
+            "type": "QUERY",
+            "module": "__unknown__",
+            "version": "__unknown__"
+          },
+          "type": "firestore.googleapis.com/document/read_count"
+        },
+        "resource": {
+          "labels": {
+            "project_id": "fridacodeguard"
+          },
+          "type": "firestore_instance"
+        },
+        "metricKind": "DELTA",
+        "valueType": "INT64",
+        "metadata": null,
+        "unit": "",
+        "description": ""
+      }
+    }
+  ],
+  [
+    {
+      "projectId": "simangiftregistry",
+      "series": {
+        "points": [
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796069347",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796072947",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796065747",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796069347",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796062147",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796065747",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796058547",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796062147",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796054947",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796058547",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796051347",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796054947",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796047747",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796051347",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796015347",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796018947",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796011747",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796015347",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796008147",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796011747",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796004547",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796008147",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796000947",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796004547",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1795997347",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796000947",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1795993747",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1795997347",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1795990147",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1795993747",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1795986547",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1795990147",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "0",
+              "value": "int64Value"
+            }
+          }
+        ],
+        "metric": {
+          "labels": {
+            "type": "LOOKUP",
+            "version": "__unknown__",
+            "module": "__unknown__"
+          },
+          "type": "firestore.googleapis.com/document/read_count"
+        },
+        "resource": {
+          "labels": {
+            "project_id": "simangiftregistry"
+          },
+          "type": "firestore_instance"
+        },
+        "metricKind": "DELTA",
+        "valueType": "INT64",
+        "metadata": null,
+        "unit": "",
+        "description": ""
+      }
+    },
+    {
+      "projectId": "simangiftregistry",
+      "series": {
+        "points": [
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796069347",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796072947",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "68",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796065747",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796069347",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "51",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796062147",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796065747",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "81",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796058547",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796062147",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "26",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796054947",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796058547",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "1",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796051347",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796054947",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "1",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796047747",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796051347",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "1",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796015347",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796018947",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "10",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796011747",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796015347",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "104",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796008147",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796011747",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "72",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796004547",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796008147",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "199",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796000947",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796004547",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "212",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1795997347",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796000947",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "322",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1795993747",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1795997347",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "348",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1795990147",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1795993747",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "372",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1795986547",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1795990147",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "239",
+              "value": "int64Value"
+            }
+          }
+        ],
+        "metric": {
+          "labels": {
+            "type": "NOT_FOUND",
+            "version": "__unknown__",
+            "module": "__unknown__"
+          },
+          "type": "firestore.googleapis.com/document/read_count"
+        },
+        "resource": {
+          "labels": {
+            "project_id": "simangiftregistry"
+          },
+          "type": "firestore_instance"
+        },
+        "metricKind": "DELTA",
+        "valueType": "INT64",
+        "metadata": null,
+        "unit": "",
+        "description": ""
+      }
+    },
+    {
+      "projectId": "simangiftregistry",
+      "series": {
+        "points": [
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796069347",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796072947",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "58099",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796065747",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796069347",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "172523",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796062147",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796065747",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "63846",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796058547",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796062147",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "89480",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796054947",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796058547",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "109280",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796051347",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796054947",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "63799",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796047747",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796051347",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "2931",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796044147",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796047747",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "1395",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796040547",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796044147",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "750",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796036947",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796040547",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "186",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796033347",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796036947",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "11",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796029747",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796033347",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "424",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796026147",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796029747",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "86",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796022547",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796026147",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "241",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796018947",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796022547",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "195",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796015347",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796018947",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "33437",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796011747",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796015347",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "88494",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796008147",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796011747",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "196768",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796004547",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796008147",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "114999",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1796000947",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796004547",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "81103",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1795997347",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1796000947",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "89856",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1795993747",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1795997347",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "243937",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1795990147",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1795993747",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "47903",
+              "value": "int64Value"
+            }
+          },
+          {
+            "interval": {
+              "startTime": {
+                "seconds": "1795986547",
+                "nanos": 0
+              },
+              "endTime": {
+                "seconds": "1795990147",
+                "nanos": 0
+              }
+            },
+            "value": {
+              "int64Value": "106461",
+              "value": "int64Value"
+            }
+          }
+        ],
+        "metric": {
+          "labels": {
+            "module": "__unknown__",
+            "type": "QUERY",
+            "version": "__unknown__"
+          },
+          "type": "firestore.googleapis.com/document/read_count"
+        },
+        "resource": {
+          "labels": {
+            "project_id": "simangiftregistry"
+          },
+          "type": "firestore_instance"
+        },
+        "metricKind": "DELTA",
+        "valueType": "INT64",
+        "metadata": null,
+        "unit": "",
+        "description": ""
+      }
+    }
+  ]
+]

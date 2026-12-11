@@ -14,8 +14,12 @@
       "dependsOn": ["^check-types"]
     },
     "dev": {
-      "cache": false,
+      "cache": true,
       "persistent": true
+    },
+    "//#emulators": { 
+      "cache": true, 
+      "persistent": true 
     }
   }
 }
