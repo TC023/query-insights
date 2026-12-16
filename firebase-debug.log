@@ -1,0 +1,110 @@
+[debug] [2026-12-16T18:13:46.682Z] ----------------------------------------------------------------------
+[debug] [2026-12-16T18:13:46.684Z] Command:       C:\nvm4w\nodejs\node.exe C:\nvm4w\nodejs\node_modules\firebase-tools\lib\bin\firebase.js emulators:start --inspect-functions --only functions
+[debug] [2026-12-16T18:13:46.684Z] CLI Version:   15.28.2
+[debug] [2026-12-16T18:13:46.684Z] Platform:      win32
+[debug] [2026-12-16T18:13:46.684Z] Node Version:  v22.22.2
+[debug] [2026-12-16T18:13:46.685Z] Detected Agent: unknown
+[debug] [2026-12-16T18:13:46.685Z] Time:          Wed Dec 16 2026 12:13:46 GMT-0600 (hora estándar central)
+[debug] [2026-12-16T18:13:46.685Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-16T18:13:46.693Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[debug] [2026-12-16T18:14:02.049Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-16T18:14:02.049Z] > authorizing via signed-in user (alonso.lopez@softtek.com)
+[info] i  emulators: Starting emulators: functions {"metadata":{"emulator":{"name":"hub"},"message":"Starting emulators: functions"}}
+[debug] [2026-12-16T18:14:02.055Z] [logging] Logging Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-12-16T18:14:02.055Z] assigned listening specs for emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000},{"address":"::1","family":"IPv6","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}]},"metadata":{"message":"assigned listening specs for emulators"}}
+[debug] [2026-12-16T18:14:02.058Z] Write emulator hub locator at C:\Users\alons\AppData\Local\Temp\hub-fridacodeguard.json
+[debug] [2026-12-16T18:14:02.076Z] [functions] Functions Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-12-16T18:14:02.076Z] [eventarc] Eventarc Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-12-16T18:14:02.076Z] [tasks] Cloud Tasks Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2026-12-16T18:14:02.076Z] late-assigned ports for functions and eventarc emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000},{"address":"::1","family":"IPv6","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"functions":[{"address":"127.0.0.1","family":"IPv4","port":5001}],"eventarc":[{"address":"127.0.0.1","family":"IPv4","port":9299}],"tasks":[{"address":"127.0.0.1","family":"IPv4","port":9499}]},"metadata":{"message":"late-assigned ports for functions and eventarc emulators"}}
+[warn] !  functions: You are running the Functions emulator in debug mode. This means that functions will execute in sequence rather than in parallel. {"metadata":{"emulator":{"name":"functions"},"message":"You are running the Functions emulator in debug mode. This means that functions will execute in sequence rather than in parallel."}}
+[warn] !  functions: The following emulators are not running, calls to these services from the Functions emulator will affect production: apphosting, auth, firestore, database, hosting, pubsub, storage, dataconnect {"metadata":{"emulator":{"name":"functions"},"message":"The following emulators are not running, calls to these services from the Functions emulator will affect production: \u001b[1mapphosting, auth, firestore, database, hosting, pubsub, storage, dataconnect\u001b[22m"}}
+[debug] [2026-12-16T18:14:02.231Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2026-12-16T18:14:02.231Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
+[warn] !  functions: Application Default Credentials detected. Non-emulated services will access production using these credentials. Be careful! {"metadata":{"emulator":{"name":"functions"},"message":"Application Default Credentials detected. Non-emulated services will access production using these credentials. Be careful!"}}
+[debug] [2026-12-16T18:14:03.338Z] Checked if tokens are valid: false, expires at: 1797373476946
+[debug] [2026-12-16T18:14:03.338Z] Checked if tokens are valid: false, expires at: 1797373476946
+[debug] [2026-12-16T18:14:03.338Z] > refreshing access token with scopes: []
+[debug] [2026-12-16T18:14:03.339Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-12-16T18:14:03.339Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-16T18:14:03.511Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-12-16T18:14:03.512Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-12-16T18:14:03.531Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/fridacodeguard/adminSdkConfig [none]
+[debug] [2026-12-16T18:14:04.038Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/fridacodeguard/adminSdkConfig 200
+[debug] [2026-12-16T18:14:04.039Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/fridacodeguard/adminSdkConfig {"projectId":"fridacodeguard","databaseURL":"https://fridacodeguard-default-rtdb.firebaseio.com","storageBucket":"fridacodeguard.firebasestorage.app"}
+[info] i  functions: Watching "C:\Users\alons\cosasSofttek\query-insights\apps\functions" for Cloud Functions... {"metadata":{"emulator":{"name":"functions"},"message":"Watching \"C:\\Users\\alons\\cosasSofttek\\query-insights\\apps\\functions\" for Cloud Functions..."}}
+[debug] [2026-12-16T18:14:04.060Z] Validating nodejs source
+[warn] !  functions: package.json indicates an outdated version of firebase-functions. Please upgrade using npm install --save firebase-functions@latest in your functions directory. 
+[debug] [2026-12-16T18:14:11.047Z] > [functions] package.json contents: {
+  "name": "functions",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "serve": "npm run build && firebase emulators:start --only functions",
+    "shell": "npm run build && firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": {
+    "node": "24"
+  },
+  "main": "dist/index.js",
+  "dependencies": {
+    "@google-cloud/logging": "^12.3.1",
+    "@google-cloud/monitoring": "^6.2.0",
+    "firebase-admin": "^13.6.0",
+    "firebase-functions": "^7.0.0"
+  },
+  "devDependencies": {
+    "firebase-functions-test": "^3.4.1",
+    "typescript": "^6.0.0"
+  },
+  "private": true
+}
+[debug] [2026-12-16T18:14:11.047Z] Building nodejs source
+[debug] [2026-12-16T18:14:11.048Z] Failed to find version of module node: reached end of search path C:\Users\alons\cosasSofttek\query-insights\apps\functions\node_modules
+[warn] !  functions: Your requested "node" version "24" doesn't match your global version "22". Using node@22 from host. 
+[debug] [2026-12-16T18:14:11.051Z] Could not find functions.yaml. Must use http discovery
+[debug] [2026-12-16T18:14:11.057Z] Found firebase-functions binary at 'C:\Users\alons\cosasSofttek\query-insights\apps\functions\node_modules\.bin\firebase-functions'
+[info] Serving at port 8625
+
+[debug] [2026-12-16T18:14:17.438Z] Got response from /__/functions.yaml {"specVersion":"v1alpha1","endpoints":{"helloWorld":{"availableMemoryMb":null,"timeoutSeconds":null,"minInstances":null,"maxInstances":null,"ingressSettings":null,"concurrency":null,"serviceAccountEmail":null,"vpc":null,"platform":"gcfv2","labels":{},"httpsTrigger":{},"entryPoint":"helloWorld"}},"extensions":{},"requiredAPIs":[]}
+[info] +  functions: Loaded functions definitions from source: helloWorld. {"metadata":{"emulator":{"name":"functions"},"message":"Loaded functions definitions from source: helloWorld."}}
+[info] +  functions[us-central1-helloWorld]: http function initialized (http://127.0.0.1:5001/fridacodeguard/us-central1/helloWorld). {"metadata":{"emulator":{"name":"functions"},"message":"\u001b[1mhttp\u001b[22m function initialized (http://127.0.0.1:5001/fridacodeguard/us-central1/helloWorld)."}}
+[info] +  functions: Using debug port 9229 for functions codebase default {"metadata":{"emulator":{"name":"functions"},"message":"Using debug port 9229 for functions codebase default"}}
+[debug] [2026-12-16T18:14:20.484Z] [worker-pool] addWorker(~shared~) {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] addWorker(~shared~)"}}
+[debug] [2026-12-16T18:14:20.485Z] [worker-pool] Adding worker with key ~free~, total=1 {"metadata":{"emulator":{"name":"functions"},"message":"[worker-pool] Adding worker with key ~free~, total=1"}}
+[info] >  Debugger listening on ws://127.0.0.1:9229/15d3d748-437a-46bf-a088-4b0572f3c7a7 {"user":"Debugger listening on ws://127.0.0.1:9229/15d3d748-437a-46bf-a088-4b0572f3c7a7\r","metadata":{"emulator":{"name":"functions"},"message":"\u001b[90m> \u001b[39m Debugger listening on ws://127.0.0.1:9229/15d3d748-437a-46bf-a088-4b0572f3c7a7\r"}}
+[info] >  For help, see: https://nodejs.org/en/docs/inspector {"user":"For help, see: https://nodejs.org/en/docs/inspector\r","metadata":{"emulator":{"name":"functions"},"message":"\u001b[90m> \u001b[39m For help, see: https://nodejs.org/en/docs/inspector\r"}}
+[info] >  (node:65828) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead. {"user":"(node:65828) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.","metadata":{"emulator":{"name":"functions"},"message":"\u001b[90m> \u001b[39m (node:65828) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead."}}
+[info] >  (Use `node --trace-deprecation ...` to show where the warning was created) {"user":"(Use `node --trace-deprecation ...` to show where the warning was created)","metadata":{"emulator":{"name":"functions"},"message":"\u001b[90m> \u001b[39m (Use `node --trace-deprecation ...` to show where the warning was created)"}}
+[debug] [2026-12-16T18:14:21.315Z] [runtime-status] [65828] Resolved module firebase-admin {"declared":true,"installed":true,"version":"13.10.0","resolution":"C:\\Users\\alons\\cosasSofttek\\query-insights\\node_modules\\.pnpm\\firebase-admin@13.10.0_@fir_607a1bf8fcf8c66357c10766cfeb0fbb\\node_modules\\firebase-admin\\lib\\index.js"} {"metadata":{"emulator":{"name":"functions"},"message":"[runtime-status] [65828] Resolved module firebase-admin {\"declared\":true,\"installed\":true,\"version\":\"13.10.0\",\"resolution\":\"C:\\\\Users\\\\alons\\\\cosasSofttek\\\\query-insights\\\\node_modules\\\\.pnpm\\\\firebase-admin@13.10.0_@fir_607a1bf8fcf8c66357c10766cfeb0fbb\\\\node_modules\\\\firebase-admin\\\\lib\\\\index.js\"}"}}
+[debug] [2026-12-16T18:14:21.316Z] [runtime-status] [65828] Resolved module firebase-functions {"declared":true,"installed":true,"version":"7.4.0","resolution":"C:\\Users\\alons\\cosasSofttek\\query-insights\\node_modules\\.pnpm\\firebase-functions@7.4.0_fi_c19ce6c0679abcfe6934cba6203fedc2\\node_modules\\firebase-functions\\lib\\v2\\index.js"} {"metadata":{"emulator":{"name":"functions"},"message":"[runtime-status] [65828] Resolved module firebase-functions {\"declared\":true,\"installed\":true,\"version\":\"7.4.0\",\"resolution\":\"C:\\\\Users\\\\alons\\\\cosasSofttek\\\\query-insights\\\\node_modules\\\\.pnpm\\\\firebase-functions@7.4.0_fi_c19ce6c0679abcfe6934cba6203fedc2\\\\node_modules\\\\firebase-functions\\\\lib\\\\v2\\\\index.js\"}"}}
+[debug] [2026-12-16T18:14:21.317Z] [runtime-status] [65828] Outgoing network have been stubbed. [{"name":"http","status":"mocked"},{"name":"http","status":"mocked"},{"name":"https","status":"mocked"},{"name":"https","status":"mocked"},{"name":"net","status":"mocked"}] {"metadata":{"emulator":{"name":"functions"},"message":"[runtime-status] [65828] Outgoing network have been stubbed. [{\"name\":\"http\",\"status\":\"mocked\"},{\"name\":\"http\",\"status\":\"mocked\"},{\"name\":\"https\",\"status\":\"mocked\"},{\"name\":\"https\",\"status\":\"mocked\"},{\"name\":\"net\",\"status\":\"mocked\"}]"}}
+[debug] [2026-12-16T18:14:21.317Z] [runtime-status] [65828] Resolved module firebase-functions {"declared":true,"installed":true,"version":"7.4.0","resolution":"C:\\Users\\alons\\cosasSofttek\\query-insights\\node_modules\\.pnpm\\firebase-functions@7.4.0_fi_c19ce6c0679abcfe6934cba6203fedc2\\node_modules\\firebase-functions\\lib\\v2\\index.js"} {"metadata":{"emulator":{"name":"functions"},"message":"[runtime-status] [65828] Resolved module firebase-functions {\"declared\":true,\"installed\":true,\"version\":\"7.4.0\",\"resolution\":\"C:\\\\Users\\\\alons\\\\cosasSofttek\\\\query-insights\\\\node_modules\\\\.pnpm\\\\firebase-functions@7.4.0_fi_c19ce6c0679abcfe6934cba6203fedc2\\\\node_modules\\\\firebase-functions\\\\lib\\\\v2\\\\index.js\"}"}}
+[debug] [2026-12-16T18:14:21.317Z] [runtime-status] [65828] Detected firebase-functions v7+, skipping legacy stubs. {"metadata":{"emulator":{"name":"functions"},"message":"[runtime-status] [65828] Detected firebase-functions v7+, skipping legacy stubs."}}
+[debug] [2026-12-16T18:14:21.318Z] [runtime-status] [65828] Resolved module firebase-admin {"declared":true,"installed":true,"version":"13.10.0","resolution":"C:\\Users\\alons\\cosasSofttek\\query-insights\\node_modules\\.pnpm\\firebase-admin@13.10.0_@fir_607a1bf8fcf8c66357c10766cfeb0fbb\\node_modules\\firebase-admin\\lib\\index.js"} {"metadata":{"emulator":{"name":"functions"},"message":"[runtime-status] [65828] Resolved module firebase-admin {\"declared\":true,\"installed\":true,\"version\":\"13.10.0\",\"resolution\":\"C:\\\\Users\\\\alons\\\\cosasSofttek\\\\query-insights\\\\node_modules\\\\.pnpm\\\\firebase-admin@13.10.0_@fir_607a1bf8fcf8c66357c10766cfeb0fbb\\\\node_modules\\\\firebase-admin\\\\lib\\\\index.js\"}"}}
+[debug] [2026-12-16T18:14:21.415Z] [runtime-status] [65828] Resolved module firebase-functions {"declared":true,"installed":true,"version":"7.4.0","resolution":"C:\\Users\\alons\\cosasSofttek\\query-insights\\node_modules\\.pnpm\\firebase-functions@7.4.0_fi_c19ce6c0679abcfe6934cba6203fedc2\\node_modules\\firebase-functions\\lib\\v2\\index.js"} {"metadata":{"emulator":{"name":"functions"},"message":"[runtime-status] [65828] Resolved module firebase-functions {\"declared\":true,\"installed\":true,\"version\":\"7.4.0\",\"resolution\":\"C:\\\\Users\\\\alons\\\\cosasSofttek\\\\query-insights\\\\node_modules\\\\.pnpm\\\\firebase-functions@7.4.0_fi_c19ce6c0679abcfe6934cba6203fedc2\\\\node_modules\\\\firebase-functions\\\\lib\\\\v2\\\\index.js\"}"}}
+[debug] [2026-12-16T18:14:21.630Z] [runtime-status] [65828] firebase-admin has been stubbed. {"adminResolution":{"declared":true,"installed":true,"version":"13.10.0","resolution":"C:\\Users\\alons\\cosasSofttek\\query-insights\\node_modules\\.pnpm\\firebase-admin@13.10.0_@fir_607a1bf8fcf8c66357c10766cfeb0fbb\\node_modules\\firebase-admin\\lib\\index.js"}} {"metadata":{"emulator":{"name":"functions"},"message":"[runtime-status] [65828] firebase-admin has been stubbed. {\"adminResolution\":{\"declared\":true,\"installed\":true,\"version\":\"13.10.0\",\"resolution\":\"C:\\\\Users\\\\alons\\\\cosasSofttek\\\\query-insights\\\\node_modules\\\\.pnpm\\\\firebase-admin@13.10.0_@fir_607a1bf8fcf8c66357c10766cfeb0fbb\\\\node_modules\\\\firebase-admin\\\\lib\\\\index.js\"}}"}}
+[debug] [2026-12-16T18:14:21.634Z] [runtime-status] [65828] Functions runtime initialized. {"cwd":"C:\\Users\\alons\\cosasSofttek\\query-insights\\apps\\functions","node_version":"22.22.2"} {"metadata":{"emulator":{"name":"functions"},"message":"[runtime-status] [65828] Functions runtime initialized. {\"cwd\":\"C:\\\\Users\\\\alons\\\\cosasSofttek\\\\query-insights\\\\apps\\\\functions\",\"node_version\":\"22.22.2\"}"}}
+[debug] [2026-12-16T18:14:21.634Z] [runtime-status] [65828] Listening to port: \\?\pipe\fire_emu_f43220ebdf13b4c1 {"metadata":{"emulator":{"name":"functions"},"message":"[runtime-status] [65828] Listening to port: \\\\?\\pipe\\fire_emu_f43220ebdf13b4c1"}}
+[debug] [2026-12-16T18:14:21.688Z] [worker-~free~-096a8bd4-3fae-4454-97ad-ce84559799c5]: IDLE {"metadata":{"emulator":{"name":"functions"},"message":"[worker-~free~-096a8bd4-3fae-4454-97ad-ce84559799c5]: IDLE"}}
+[debug] [2026-12-16T18:14:21.695Z] Could not find VSCode notification endpoint: TypeError: fetch failed. If you are not running the Firebase SQL Connect VSCode extension, this is expected and not an issue.
+[info] 
+┌─────────────────────────────────────────────────────────────┐
+│ ✔  All emulators ready! It is now safe to connect your app. │
+│ i  View Emulator UI at http://127.0.0.1:4000/               │
+└─────────────────────────────────────────────────────────────┘
+
+┌───────────┬────────────────┬─────────────────────────────────┐
+│ Emulator  │ Host:Port      │ View in Emulator UI             │
+├───────────┼────────────────┼─────────────────────────────────┤
+│ Functions │ 127.0.0.1:5001 │ http://127.0.0.1:4000/functions │
+└───────────┴────────────────┴─────────────────────────────────┘
+  Emulator Hub host: 127.0.0.1 port: 4400
+  Other reserved ports: 4500
+
+Issues? Report them at https://github.com/firebase/firebase-tools/issues and attach the *-debug.log files.
+ 
