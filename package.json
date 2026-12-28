@@ -5,6 +5,7 @@
     "build": "turbo run build",
     "emulators": "firebase emulators:start --inspect-functions --only functions",
     "dev:apps": "turbo run dev",
+    "dev:portal": "pnpm --filter @repo/server --filter @repo/web --parallel run dev",
     "dev": "turbo run //#emulators dev",
     "lint": "turbo run lint",
     "format": "prettier --write \"**/*.{ts,tsx,md}\"",

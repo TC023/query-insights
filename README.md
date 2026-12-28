@@ -24,6 +24,10 @@ This Turborepo includes the following packages/apps:
 
 Each package/app is 100% [TypeScript](https://www.typescriptlang.org/).
 
+### Local project portal
+
+Run `pnpm dev:portal` to start the web portal and its Express API together. The API's `GET /api/projects` endpoint uses the Google Cloud CLI, so authenticate with `gcloud auth login` before opening the portal.
+
 ### Utilities
 
 This Turborepo has some additional tools already setup for you:
