@@ -26,7 +26,7 @@ Each package/app is 100% [TypeScript](https://www.typescriptlang.org/).
 
 ### Local project portal
 
-Run `pnpm dev:portal` to start the web portal and its Express API together. The API's `GET /api/projects` endpoint uses the Google Cloud CLI, so authenticate with `gcloud auth login` before opening the portal.
+Run `pnpm dev:portal` to start the web portal and its Express API together. Authenticate with `gcloud auth login` first. The portal checks each project's Cloud Logging buckets and queries Firestore audit events from the linked BigQuery dataset's `_AllLogs` view. The selected project's bucket must have Log Analytics enabled and a linked BigQuery dataset; the CLI identity also needs permission to list Logging buckets and links, create BigQuery jobs, and read the linked dataset.
 
 ### Utilities
 

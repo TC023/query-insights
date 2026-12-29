@@ -1,116 +1,66 @@
-import { useEffect, useState } from 'react'
-import { ChevronDown, Flame, Radio } from 'lucide-react'
+import { Flame, Radio } from 'lucide-react'
 
-interface GcloudProject {
+export interface QueryBucket {
+  bucketId: string | null
+  location: string | null
+  linkedDatasetId: string | null
+  status: 'ready' | 'missing' | 'analytics-disabled' | 'dataset-not-linked' | 'unavailable'
+  error?: string
+}
+
+export interface GcloudProject {
   projectId: string
   name?: string
+  queryBucket: QueryBucket
 }
 
 interface ProjectListenBarProps {
-  listenConnections: number
+  projects: GcloudProject[]
+  selectedProjectId: string
+  isLoadingProjects: boolean
+  error: string | null
+  onProjectChange: (projectId: string) => void
 }
 
-function isGcloudProject(value: unknown): value is GcloudProject {
-  return (
-    typeof value === 'object' &&
-    value !== null &&
-    'projectId' in value &&
-    typeof value.projectId === 'string' &&
-    (!('name' in value) || typeof value.name === 'string')
-  )
+const bucketStatusText: Record<QueryBucket['status'], string> = {
+  ready: 'SQL disponible',
+  missing: 'Sin bucket de logs',
+  'analytics-disabled': 'Analytics desactivado',
+  'dataset-not-linked': 'Dataset sin enlazar',
+  unavailable: 'No se pudo verificar',
 }
 
-function ProjectListenBar({ listenConnections }: ProjectListenBarProps) {
-  const [projects, setProjects] = useState<GcloudProject[]>([])
-  const [selectedProjectId, setSelectedProjectId] = useState('')
-  const [isLoading, setIsLoading] = useState(true)
-  const [error, setError] = useState<string | null>(null)
-
-  useEffect(() => {
-    let isMounted = true
-
-    async function loadProjects() {
-      try {
-        const response = await fetch('/api/projects')
-        const payload: unknown = await response.json()
-
-        if (!response.ok) {
-          const message =
-            typeof payload === 'object' &&
-            payload !== null &&
-            'error' in payload &&
-            typeof payload.error === 'string'
-              ? payload.error
-              : 'No se pudieron cargar los proyectos.'
-          throw new Error(message)
-        }
-
-        if (!Array.isArray(payload) || !payload.every(isGcloudProject)) {
-          throw new Error('El servidor devolvió una lista de proyectos no válida.')
-        }
-
-        if (isMounted) {
-          setProjects(payload)
-          setSelectedProjectId(payload[0]?.projectId ?? '')
-        }
-      } catch (loadError) {
-        if (isMounted) {
-          setError(
-            loadError instanceof Error
-              ? loadError.message
-              : 'No se pudieron cargar los proyectos.',
-          )
-        }
-      } finally {
-        if (isMounted) setIsLoading(false)
-      }
-    }
-
-    void loadProjects()
-    return () => {
-      isMounted = false
-    }
-  }, [])
+function ProjectListenBar({
+  projects,
+  selectedProjectId,
+  isLoadingProjects,
+  error,
+  onProjectChange,
+}: ProjectListenBarProps) {
+  const selectedProject = projects.find((project) => project.projectId === selectedProjectId)
+  const bucket = selectedProject?.queryBucket
 
   return (
     <div className="project-toolbar">
-      <label className="content-project-switcher">
-        <span className="project-avatar"><Flame size={17} fill="currentColor" /></span>
-        <span className="project-copy">
-          <span className="project-label">PROYECTO ACTUAL</span>
-          <select
-            className="project-select"
-            aria-label="Seleccionar proyecto de Google Cloud"
-            value={selectedProjectId}
-            onChange={(event) => setSelectedProjectId(event.target.value)}
-            disabled={isLoading || projects.length === 0}
-          >
-            <option value="" disabled>
-              {isLoading ? 'Cargando proyectos...' : 'No hay proyectos disponibles'}
-            </option>
-            {projects.map((project) => (
-              <option key={project.projectId} value={project.projectId}>
-                {project.name && project.name !== project.projectId
-                  ? `${project.name} (${project.projectId})`
-                  : project.projectId}
-              </option>
-            ))}
-          </select>
-        </span>
-        <ChevronDown size={15} className="project-chevron" />
-      </label>
+      <form className="content-project-switcher" onSubmit={(event) => { event.preventDefault(); onProjectChange(String(new FormData(event.currentTarget).get('projectId') ?? '').trim()) }}><span className="project-avatar"><Flame size={17} fill="currentColor" /></span><label className="project-copy"><span className="project-label">ID DEL PROYECTO</span><input className="project-select" name="projectId" aria-label="ID del proyecto de Google Cloud" placeholder="ej. palacio-pwa" required /></label><button type="submit">Consultar</button></form>
       {error && <span className="project-error" role="alert">{error}</span>}
       <div
-        className="listen-indicator"
+        className={`listen-indicator ${bucket?.status === 'ready' ? '' : 'query-bucket-unavailable'}`}
         role="status"
-        aria-label={`${listenConnections} conexiones de listen activas`}
+        aria-label={`Query bucket: ${bucket ? bucketStatusText[bucket.status] : 'pendiente'}`}
       >
         <span className="listen-icon"><Radio size={17} /></span>
         <span className="listen-copy">
-          <strong>{listenConnections} conexiones de listen activas</strong>
-          <small>Escuchas en tiempo real de Firestore</small>
+          <strong>Query bucket: {bucket ? bucketStatusText[bucket.status] : isLoadingProjects ? 'verificando...' : selectedProjectId ? 'Sin datos' : 'Introduce un proyecto'}</strong>
+          <small>
+            {bucket?.bucketId
+              ? `${bucket.bucketId}${bucket.linkedDatasetId ? ` · ${bucket.linkedDatasetId}` : ''}`
+              : 'Cloud Logging · BigQuery'}
+          </small>
         </span>
-        <span className="listen-live"><i /> Conectado</span>
+        <span className="listen-live">
+          <i />{bucket?.status === 'ready' ? 'Listo' : 'Revisar'}
+        </span>
       </div>
     </div>
   )

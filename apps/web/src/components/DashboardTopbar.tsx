@@ -1,5 +1,4 @@
-import { Button, Input, Tooltip } from 'antd'
-import { Bell, CircleHelp, Command, Search } from 'lucide-react'
+import { Command } from 'lucide-react'
 
 function DashboardTopbar() {
   return (
@@ -11,20 +10,6 @@ function DashboardTopbar() {
         </a>
         <span className="brand-divider" />
         <div className="breadcrumb"><span>Proyectos</span><span className="breadcrumb-slash">/</span><strong>Resumen</strong></div>
-      </div>
-      <div className="topbar-actions">
-        <Input
-          className="global-search"
-          prefix={<Search size={15} />}
-          suffix={<kbd>⌘ K</kbd>}
-          placeholder="Buscar..."
-        />
-        <Tooltip title="Ayuda">
-          <Button className="icon-button" aria-label="Ayuda" icon={<CircleHelp size={17} />} />
-        </Tooltip>
-        <Tooltip title="Notificaciones">
-          <Button className="icon-button notification-button" aria-label="Notificaciones" icon={<Bell size={17} />} />
-        </Tooltip>
       </div>
     </header>
   )
